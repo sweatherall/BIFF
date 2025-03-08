@@ -1,2 +1,7 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+
+@theme {
+	--color-biff-red-500: #860000;
+	--color-biff-red-600: #650202;
+}
