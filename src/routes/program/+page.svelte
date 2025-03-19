@@ -1,23 +1,16 @@
-<div class="mx-auto max-w-md overflow-hidden rounded-xl bg-white shadow-md md:max-w-2xl">
-	<div class="md:flex">
-		<div class="md:shrink-0">
-			<img
-				class="h-48 w-full object-cover md:h-full md:w-48"
-				src="/img/biff-logo.png"
-				alt="Modern building architecture"
-			/>
-		</div>
-		<div class="p-8">
-			<div class="text-sm font-semibold tracking-wide text-indigo-500 uppercase">
-				Company retreats
-			</div>
-			<a href="/" class="mt-1 block text-lg leading-tight font-medium text-black hover:underline">
-				Incredible accommodation for your team
-			</a>
-			<p class="mt-2 text-gray-500">
-				Looking to take your team away on a retreat to enjoy awesome food and take in some sunshine?
-				We have a list of places to do just that.
-			</p>
-		</div>
-	</div>
-</div>
+<script lang="ts">
+	import { browser } from '$app/environment';
+	import Thursday from './Thursday.svelte';
+	import Friday from './Friday.svelte';
+	import Saturday from './Saturday.svelte';
+	import Tabs from './Tabs.svelte';
+
+	// List of tab items with labels, values and assigned components
+	let items = [
+		{ label: 'Thursday', value: 1, component: Thursday },
+		{ label: 'Friday', value: 2, component: Friday },
+		{ label: 'Saturday', value: 3, component: Saturday }
+	];
+</script>
+
+<Tabs {items} />

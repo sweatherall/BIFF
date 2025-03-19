@@ -1,0 +1,54 @@
+{
+	"date": "Saturday, April 5th",
+	"title": "Local & International Documentaries",
+	"location": "The Bishop Bar",
+	"locationWebsite": "https://www.thebishopbar.com/",
+	"startTime": "6:30 PM",
+	"lightsOutTime": "6:50 PM",
+	"films": [
+		{
+			"name": "The Amateur Circus",
+			"image": "the-amateur-circus.webp",
+			"director": "Erik Thein",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": "https://www.instagram.com/theamateurcircusfilm/"
+			},
+			"description": "Burning in Galena Manor documents the true story of Milton Alford who, in 1955 became the city of Houston's first African American fire fighter."
+		},
+		{
+			"name": "Article 31",
+			"image": "article-31.jpg",
+			"director": "André Guima",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Two Indiana women share their stories of living as a tenant under abusive landlords in Indiana and highlight the emotional, physical, and financial toll of their experiences. Through an expert interview and a compilation of found footage, the viewer is introduced to the broader context of renter's rights and protections in Indiana and its systemic failures."
+		},
+		{
+			"name": "Terry’s Little Village",
+			"image": "terrys-little-village.jpg",
+			"director": "Jack Kukolic",
+			"website": "https://www.oakwoodfilms.ca/terrys-little-village",
+			"socials": {
+				"facebook": "https://www.facebook.com/TerryWilsonsLittleVillage",
+				"instagram": "https://instagram.com/oakwoodfilms/"
+			},
+			"description": "As Meadowvale Village and its historic charm crumbles under growing  development, Terry Wilson creates a heartfelt tribute to the village in  his very own backyard. Terry Wilson is a 70-year-old lifelong resident of Meadowvale  Village, Ontario's first heritage district.  As development looms and  begins to destroy Terry’s favourite place in the world, he recreates  pieces of history in his backyard, crafting an oasis where it feels like  nothing has changed.  A beautiful tribute to his childhood, his mother,  and his town, Terry passionately fights to preserve history in a world  that’s too anxious for change."
+		},
+		{
+			"name": "Pastures and Panels",
+			"image": "pastures-and-panels.jpg",
+			"director": "Tucker Gragg",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Independent family farms across the U.S. are facing steep challenges,  but some farmers have discovered a way to turn things around:'solar  grazing'. By raising sheep under solar panels and using them to keep the  grass low, these generational farmers are combining agriculture with  clean energy. This innovative practice has become a national movement,  with tens of thousands of sheep now grazing solar fields. Pastures and Panels tells the story of Daniel Dotterer, a  7th-generation Pennsylvania farmer, and other family farms who’ve  breathed new life into their land through solar grazing. Their stories  capture the decline of small, independent farms and the hope for a new  beginning. By uniting farming and energy production, these farmers are  preserving their family legacies while helping to power America's  future."
+		}
+	]
+}

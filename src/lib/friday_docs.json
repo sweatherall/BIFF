@@ -1,0 +1,43 @@
+{
+	"date": "Friday, April 4th",
+	"title": "Local & International Documentaries",
+	"location": "The Bishop Bar",
+	"locationWebsite": "https://www.thebishopbar.com/",
+	"startTime": "7:00 PM",
+	"lightsOutTime": "7:20 PM",
+	"films": [
+		{
+			"name": "Baller State of Mind: The Philosophy of David Arquette",
+			"image": "baller-state-of-mind.jpg",
+			"director": "Betsy Pike",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Exploration of the world view of David Arquette."
+		},
+		{
+			"name": "Zana",
+			"image": "zana.jpg",
+			"director": "Grace Williams, Emily Segura Maze",
+			"website": "https://theradavist.com/zana-film-premiere/",
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Four young women attempt to make history and three-peat in the historic Little 500 bike race at Indiana University. Through their experience racing for Zana, they examine what it means to be a woman in sport."
+		},
+		{
+			"name": "Calling the Wild",
+			"image": "calling-the-wild.jpg",
+			"director": "Brynn Smarrella, Madelin Crawford",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "A wolf trainer pushes the boundaries of animal medical care by listening and building trust."
+		}
+	]
+}

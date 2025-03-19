@@ -1,0 +1,58 @@
+{
+	"date": "Thursday, April 3rd",
+	"title": "Student Showcase Block II",
+	"location": "Redbud Books",
+	"locationWebsite": "https://redbudbooks.org/",
+	"startTime": "8:10 PM",
+	"lightsOutTime": null,
+	"films": [
+		{
+			"name": "Club Lasagna",
+			"image": "",
+			"director": "Naomi Yoder",
+			"school": "Taylor University",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "A spy-in-training dials into an unusual, small-town restaurant on her first field mission."
+		},
+		{
+			"name": "Claws",
+			"image": "",
+			"director": "Jake Myers",
+			"school": "Indiana University",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "A man struggling with his childhood trauma has a deadly encounter with a lobster monster."
+		},
+		{
+			"name": "Deadringer",
+			"image": "",
+			"director": "Myla Tissandier",
+			"school": "Indiana University",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Set in current day 2020's, a girl named Sylvia, whose haunted past manifests itself in her current day life. While not only navigating her mind, she has to navigate the horrors of the woods that encapsulates all that she fears."
+		},
+		{
+			"name": "Wilderness Trip",
+			"image": "",
+			"director": "Aidan Merck",
+			"school": "Taylor University",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "An ill-equipped camp counselor reluctantly leads a group of campers on a two night camping trip."
+		}
+	]
+}

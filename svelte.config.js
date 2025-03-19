@@ -9,7 +9,11 @@ const config = {
 
 	kit: {
 		adapter: adapter()
+		// paths: {
+		// 	relative: false,
+		// },
 	}
+	// bundleStrategy: 'single',
 };
 
 export default config;

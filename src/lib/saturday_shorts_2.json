@@ -1,0 +1,70 @@
+{
+	"date": "Saturday, April 5th",
+	"title": "Local & International Shorts Block II",
+	"location": "The Bishop Bar",
+	"locationWebsite": "https://www.thebishopbar.com/",
+	"startTime": "9:05 PM",
+	"lightsOutTime": "9:25 PM",
+	"films": [
+		{
+			"name": "Cow Killer",
+			"image": "cow-killer.jpg",
+			"country": "Iran",
+			"director": "Farhad Mohamadzadeh",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Naser's sick cow is about to die, but it lives due to Khazar's (his granddaughter) wish for it to be healed. Naser recognizes this as a miracle and goes after other sick cows, along with Khazar, to repeat the miracle."
+		},
+		{
+			"name": "Gralloch",
+			"image": "gralloch.jpg",
+			"country": "USA",
+			"director": "Michael Ramova",
+			"website": "https://ramova.com/",
+			"socials": {
+				"facebook": null,
+				"instagram": "https://www.instagram.com/officialjohncampanile/"
+			},
+			"description": "A mystery is brewing in Nazi occupied Romania, were a German soldier will find the horrible truth."
+		},
+		{
+			"name": "Gratuity Not Included",
+			"image": "gratuity-not-included.webp",
+			"country": "USA",
+			"director": "Odin Bercu, Campbell Beattie",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Intended to capture the sounds and character of downtown Colorado  Springs, Gratuity Not Included is a story about partnerships at work.  When a veteran valet named Jude is assigned a cocky new coworker, his  new partner quickly begins to steal from guests. As the newcomer, Vince  is emboldened by continued success, Jude starts to fear for the safety  of his position. Throughout the film, each of the incompatible duo attempts to lure  the other onto their side of the debate. Their interactions examine the  contrast between loyalty and freedom and their disagreement ultimately  brings disaster as fear festers inside both characters."
+		},
+		{
+			"name": "Dark Reels: The Black Ghost",
+			"image": "dark-reels.jpg",
+			"country": "USA",
+			"director": "Caleb Allison",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Dark Reels is a feature length horror anthology comprised of three short films (Rover, Black Ghost, and Vinegar Syndrome) that explores the trauma of family history through the nostalgia and fading memories of analogue technologies."
+		},
+		{
+			"name": "The Litter",
+			"image": "the-litter.jpg",
+			"country": "Iran",
+			"director": "Pouria Bagheri",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "A boy who has never seen his mother embarks on a journey to find her, walking the thin line between illusion, dream, and reality."
+		}
+	]
+}

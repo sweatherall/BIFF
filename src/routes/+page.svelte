@@ -1,44 +1,49 @@
-<div class="bg-white">
-	<div class="relative isolate px-6 pt-14 lg:px-8">
-		<div
-			class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80"
-			aria-hidden="true"
-		>
-			<div
-				class="relative left-[calc(50%-11rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-[72.1875rem]"
-				style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
-			></div>
-		</div>
-		<div class="mx-auto max-w-2xl py-32 sm:py-48 lg:py-56">
+<div
+	class="relative h-screen overflow-hidden bg-white bg-[url(/img/biff-council.png)] bg-cover bg-fixed bg-center bg-no-repeat"
+>
+	<div
+		class="bg-opacity-50 absolute top-0 bottom-0 w-screen bg-black"
+		style="background:rgba(0,0,0,0.5);"
+	/>
+	<div class="relative isolate px-6 lg:px-8">
+		<div class="mx-auto max-w-2xl py-45">
 			<div class="text-center">
-				<h1 class="text-5xl font-semibold tracking-tight text-balance text-gray-900 sm:text-7xl">
+				<h1 class="text-5xl font-semibold tracking-tight text-pretty text-white md:text-7xl">
 					Bloomington Indiana International Film Festival
 				</h1>
-				<h3
-					class="mt-5 text-3xl font-semibold tracking-tight text-balance text-gray-900 sm:text-5xl"
-				>
-					April 4th-5th, 2025
+				<h3 class="mt-5 text-3xl font-semibold tracking-tight text-gray-100 md:text-5xl">
+					April 3rd-5th, 2025
 				</h3>
-				<p class="mt-8 text-lg font-medium text-pretty text-gray-500 sm:text-xl/8">
+				<p class="mt-8 text-lg font-medium text-pretty text-gray-300 sm:text-xl/8">
 					Putting Bloomington, Indiana film on an international stage.
 				</p>
 				<div class="mt-10 flex items-center justify-center gap-x-6">
 					<a
-						href="#"
-						class="bg-biff-red-500 hover:bg-biff-red-600 focus-visible:outline-biff-red-500 rounded-md px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2"
-						>Submit your film</a
+						href="https://filmfreeway.com/BloomingtonIndianaFilmFestival/tickets"
+						target="_blank"
+						class="bg-biff-red-500 hover:bg-biff-red-600 focus-visible:outline-biff-red-500 text-md rounded-md px-5.5 py-3.5 font-semibold text-white shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2"
+						>Get tickets</a
 					>
 				</div>
 			</div>
 		</div>
-		<div
-			class="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]"
-			aria-hidden="true"
-		>
-			<div
-				class="relative left-[calc(50%+3rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%+36rem)] sm:w-[72.1875rem]"
-				style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
-			></div>
-		</div>
 	</div>
+</div>
+
+<div class="my-20 flex justify-center px-10 sm:px-40">
+	<p class="max-w-130 text-lg font-medium text-pretty sm:text-xl/8">
+		BIIFF's mission is to screen locally and regionally produced films and screen them next to films
+		from all over the world. BIIFF rolls out a global platform for midwest films and filmmakers to
+		springboard their festival run and careers.
+	</p>
+</div>
+
+<div class="bg-biff-red-500 relative flex justify-center px-10 py-20 sm:px-40">
+	<div
+		class="bg-biff-red-500 absolute top-0 bottom-0 w-screen bg-[url(/img/biff-bison.png)] bg-contain bg-fixed bg-center bg-no-repeat opacity-10"
+	/>
+	<h3 class="mt-5 text-3xl font-semibold tracking-tight text-white md:text-5xl">
+		Bloomington, Indiana has a rich, academy award winning history. BIIFF intends to enhance and
+		elevate the same level of film-making that garners worldwide acclaim.
+	</h3>
 </div>

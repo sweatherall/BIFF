@@ -1,0 +1,68 @@
+{
+	"date": "Friday, April 4th",
+	"title": "Local & International Shorts",
+	"location": "The Bishop Bar",
+	"locationWebsite": "https://www.thebishopbar.com/",
+	"startTime": "8:45 PM",
+	"lightsOutTime": "8:55 PM",
+	"films": [
+		{
+			"name": "Caravaggio's Last Day",
+			"image": "caravaggios-last-day.webp",
+			"director": "Paolina Weber",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null,
+				"imdb": "https://www.imdb.com/title/tt30488227/?ref_=nv_sr_srsg_0_tt_7_nm_0_in_0_q_caravaggios%2520last%2520"
+			},
+			"description": "Guided by the Archangel Gabriel, renowned Renaissance painter Caravaggio races up Italy's unforgiving coast to reclaim his stolen art, but as the race becomes fatal, he sees that the choice he made to abandon his true love, was the beginning of the end.",
+			"directorsStatement": "I was profoundly drawn to Caravaggio's story, as my artistic mission is to challenge the patriarchal hetero-normative Eurocentric canon. Caravaggio's life serves as a poignant reminder that even this brilliant artist paid the ultimate price for his unflinching honesty. By employing the film's experimental form, I wanted to create a subjective perspective to show Caravaggio's destructive internalized homophobia. In framing his tragic final day, we are alongside him. In homage to his art, I illuminated the moment of his heartbreak with chiaroscuro. I also filmed my story's transitions through the lens of color by actually placing the camera under a bucket of vibrant pigment. My hope is to allow us to see Caravaggio's essence — its purity and decay."
+		},
+		{
+			"name": "The Year of the Rat",
+			"image": "the-year-of-the-rat.jpg",
+			"director": "Isaac Matlock",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "A down-on-his-luck petty criminal gets in over his head when an old friend shows up."
+		},
+		{
+			"name": "The First Bar Mitzvah",
+			"image": "the-first-bar-mitzvah.jpg",
+			"director": "",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "When the Rabbi of a synagogue falls ill, a young rabbinical intern must lead the congregation through a Bar-Mitzvah service for the first time in his career. While practicing his speech, he is interrupted by an unsuspected visitor who he turns to for help."
+		},
+		{
+			"name": "Cliff",
+			"image": "cliff.jpg",
+			"director": "Jess Anderson",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": "https://www.instagram.com/cliffthefilm/"
+			},
+			"description": "A momentous cliff draws near a pained woman as she makes an offering to her former self."
+		},
+		{
+			"name": "Water Whispers",
+			"image": "water-whispers.jpg",
+			"country": "Hong Kong",
+			"director": "Brian Szeto",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": ""
+		}
+	]
+}

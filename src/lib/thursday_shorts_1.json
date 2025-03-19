@@ -1,0 +1,59 @@
+{
+	"date": "Thursday, April 3rd",
+	"title": "Student Showcase Block I",
+	"location": "Redbud Books",
+	"locationWebsite": "https://redbudbooks.org/",
+	"startTime": "7:30 PM",
+	"lightsOutTime": null,
+	"films": [
+		{
+			"name": "Route of the Romanesque",
+			"image": "route-of-the-romanesque.webp",
+			"director": "Emily Crosier",
+			"school": "Taylor University",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "A historic organization in Northern Portugal dedicates itself to preserving the unique history and rich culture of Portugal with the upkeep of a group of monuments known as the Route of the Romanesque."
+		},
+		{
+			"name": "Carta",
+			"image": "",
+			"director": "Devin Smith, Ethan Coppel",
+			"school": "Taylor University",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "A young couple are tragically separated by their circumstances, but come to find a way to love each other regardless."
+		},
+
+		{
+			"name": "Making Magic",
+			"image": "",
+			"director": "Devin Smith",
+			"school": "Taylor University",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "Two magicians reveal the wonder of magic through their love of the craft and amusement of their audience."
+		},
+		{
+			"name": "Second Hand",
+			"image": "",
+			"director": "Patrick Josiah Marsh",
+			"school": "Taylor University",
+			"website": null,
+			"socials": {
+				"facebook": null,
+				"instagram": null
+			},
+			"description": "When tragedy strikes a father and son, time seems to move differently."
+		}
+	]
+}

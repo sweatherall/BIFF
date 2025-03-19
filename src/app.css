@@ -4,4 +4,12 @@
 @theme {
 	--color-biff-red-500: #860000;
 	--color-biff-red-600: #650202;
+	--color-biff-red-010: #feb8b8;
+}
+
+.hide {
+	display: none;
+}
+.show {
+	display: inline;
 }
