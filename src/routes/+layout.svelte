@@ -17,7 +17,7 @@
 			<div class="mobileMenuButton flex lg:hidden">
 				<button
 					type="button"
-					class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700"
+					class="hoverButton -m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700"
 				>
 					<span class="sr-only">Open main menu</span>
 					<svg
@@ -55,7 +55,10 @@
 						<span class="sr-only">BIIFF</span>
 						<img class="h-8 w-auto" src="/img/biff-logo.png" alt="" />
 					</a>
-					<button type="button" class="closeMenuButton -m-2.5 rounded-md p-2.5 text-gray-700">
+					<button
+						type="button"
+						class="closeMenuButton hoverButton -m-2.5 rounded-md p-2.5 text-gray-700"
+					>
 						<span class="sr-only">Close menu</span>
 						<svg
 							class="size-6"

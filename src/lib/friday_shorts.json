@@ -3,17 +3,18 @@
 	"title": "Local & International Shorts",
 	"location": "The Bishop Bar",
 	"locationWebsite": "https://www.thebishopbar.com/",
-	"startTime": "8:45 PM",
+	"startTime": "8:50 PM",
 	"lightsOutTime": "8:55 PM",
 	"films": [
 		{
 			"name": "Caravaggio's Last Day",
 			"image": "caravaggios-last-day.webp",
 			"director": "Paolina Weber",
+			"origin": "New York City, NY",
 			"website": null,
 			"socials": {
 				"facebook": null,
-				"instagram": null,
+				"x": null,
 				"imdb": "https://www.imdb.com/title/tt30488227/?ref_=nv_sr_srsg_0_tt_7_nm_0_in_0_q_caravaggios%2520last%2520"
 			},
 			"description": "Guided by the Archangel Gabriel, renowned Renaissance painter Caravaggio races up Italy's unforgiving coast to reclaim his stolen art, but as the race becomes fatal, he sees that the choice he made to abandon his true love, was the beginning of the end.",
@@ -26,18 +27,19 @@
 			"website": null,
 			"socials": {
 				"facebook": null,
-				"instagram": null
+				"x": null
 			},
 			"description": "A down-on-his-luck petty criminal gets in over his head when an old friend shows up."
 		},
 		{
 			"name": "The First Bar Mitzvah",
 			"image": "the-first-bar-mitzvah.jpg",
-			"director": "",
+			"director": "Kyle Gelfand",
+			"origin": "Studio City, CA",
 			"website": null,
 			"socials": {
 				"facebook": null,
-				"instagram": null
+				"x": null
 			},
 			"description": "When the Rabbi of a synagogue falls ill, a young rabbinical intern must lead the congregation through a Bar-Mitzvah service for the first time in his career. While practicing his speech, he is interrupted by an unsuspected visitor who he turns to for help."
 		},
@@ -45,24 +47,25 @@
 			"name": "Cliff",
 			"image": "cliff.jpg",
 			"director": "Jess Anderson",
+			"origin": "Nashville, TN/Bloomington, IN",
 			"website": null,
 			"socials": {
 				"facebook": null,
-				"instagram": "https://www.instagram.com/cliffthefilm/"
+				"x": "https://www.instagram.com/cliffthefilm/"
 			},
 			"description": "A momentous cliff draws near a pained woman as she makes an offering to her former self."
 		},
 		{
 			"name": "Water Whispers",
 			"image": "water-whispers.jpg",
-			"country": "Hong Kong",
+			"origin": "Hong Kong",
 			"director": "Brian Szeto",
 			"website": null,
 			"socials": {
 				"facebook": null,
-				"instagram": null
+				"x": null
 			},
-			"description": ""
+			"description": "A bike delivery woman with bipolar disorder, living in Hong Kong, on a journey to Vietnam to fulfill her father's last wish, bringing ashes filling gently on the lake in the quiet hometown, blending into the water, discovering self-healing through water whispers, music, and listen a young girl's experience. However, it is all revealed to be a dream that unfolds after her suicide. The film explore “How do we know reality if the dream is real enough?”"
 		}
 	]
 }

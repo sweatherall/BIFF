@@ -2,11 +2,12 @@ export interface Film {
 	name: string;
 	image: string | null;
 	director: string;
+	origin?: string;
 	website: string | null;
 	description: string;
 	socials: {
 		facebook?: string | null;
-		instagram?: string | null;
+		x?: string | null;
 	};
 }
 

@@ -13,4 +13,6 @@
 	];
 </script>
 
-<Tabs {items} />
+<div class="mx-auto max-w-[1200px]">
+	<Tabs {items} />
+</div>
