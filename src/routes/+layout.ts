@@ -2,7 +2,7 @@ import { browser } from '$app/environment';
 // import MobileSwipeMenu from 'mobile-swipe-menu';
 
 export const prerender = true;
-export const trailingSlash = 'always';
+// export const trailingSlash = 'always';
 
 if (browser) {
 	// Code that uses document

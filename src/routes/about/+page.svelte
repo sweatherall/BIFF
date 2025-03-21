@@ -11,7 +11,7 @@
 				<p class="mt-8 text-lg font-medium text-pretty text-slate-900 sm:text-xl/8">
 					In its fourth year, BIIFF’s #1 goal is to show local and regional films next to films from
 					all over the world. Bloomington, Indiana is rich in film-making history and talent, we at
-					BIFF believe it is our job to showcase it.
+					BIIFF believe it is our job to showcase it.
 				</p>
 				<div class="mt-10 flex items-center justify-center gap-x-6">
 					<a
@@ -29,7 +29,7 @@
 <div class="flex-column my-20 justify-center px-10 sm:px-40">
 	<h3 class="my-5 text-3xl font-semibold tracking-tight text-slate-600 md:text-5xl">The future.</h3>
 	<p class="max-w-130 text-lg font-medium text-pretty sm:text-xl/8">
-		BIFF is only the start, future plans include grants through a film fund, a film tour showcasing
+		BIIFF is only the start, future plans include grants through a film fund, a film tour showcasing
 		highlights from the festival, and screening of feature films at multiple venues in Bloomington.
 	</p>
 </div>
