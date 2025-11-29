@@ -11,7 +11,7 @@
 	{#each items as item}
 		<li class="flex {activeTabValue === item.value ? 'active' : ''}">
 			<span
-				class="hover:border-biff-red-500 mx-1 rounded-md border-2 border-transparent px-5 py-3 hover:border-2"
+				class="mx-1 rounded-md border-2 border-transparent px-5 py-3 hover:bg-zinc-100"
 				onkeydown={handleClick(item.value)}
 				role={'tab'}
 				onclick={handleClick(item.value)}

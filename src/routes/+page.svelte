@@ -1,5 +1,5 @@
 <div
-	class="relative h-[70vh] overflow-hidden bg-white bg-[url(/img/biff-council.png)] bg-cover bg-fixed bg-center bg-no-repeat md:h-[80vh]"
+	class="relative h-[70vh] overflow-hidden bg-white bg-[url(/img/biff-board.png)] bg-cover bg-fixed bg-center bg-no-repeat md:h-[80vh]"
 >
 	<div
 		class="bg-opacity-50 absolute top-0 bottom-0 w-screen bg-black"
