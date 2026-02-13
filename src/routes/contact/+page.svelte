@@ -11,14 +11,14 @@
 				<h3 class="mt-5 text-2xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
 					biffbloom@gmail.com
 				</h3>
-				<div class="mt-10 flex items-center justify-center gap-x-6">
+				<!-- <div class="mt-10 flex items-center justify-center gap-x-6">
 					<a
 						href="https://filmfreeway.com/BloomingtonIndianaFilmFestival/tickets"
 						target="_blank"
 						class="bg-biff-red-500 hover:bg-biff-red-600 focus-visible:outline-biff-red-500 text-md rounded-md px-5.5 py-3.5 font-semibold text-white shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2"
 						>Get tickets</a
 					>
-				</div>
+				</div> -->
 			</div>
 		</div>
 	</div>

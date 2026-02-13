@@ -9,7 +9,7 @@
 		<nav class="flex items-center justify-between px-3 py-5 lg:px-8 lg:py-3" aria-label="Global">
 			<div class="flex lg:flex-1">
 				<a href="/" class="-m-1.5 p-1.5">
-					<span class="sr-only">BIIFF Bloomington</span>
+					<span class="sr-only">BIFF Bloomington</span>
 					<img class="h-8 w-auto" src="/img/biff-logo.png" alt="" />
 				</a>
 			</div>
@@ -64,7 +64,7 @@
 			>
 				<div class="flex items-center justify-between">
 					<a href="/" class="-m-1.5 p-1.5">
-						<span class="sr-only">BIIFF</span>
+						<span class="sr-only">BIFF</span>
 						<img class="h-8 w-auto" src="/img/biff-logo.png" alt="" />
 					</a>
 					<button
@@ -105,14 +105,14 @@
 								>Contact</a
 							>
 						</div>
-						<div class="py-6">
+						<!-- <div class="py-6">
 							<a
 								href="https://filmfreeway.com/BloomingtonIndianaFilmFestival/tickets"
 								target="_blank"
 								class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-gray-900 hover:bg-gray-50"
 								>Get tickets</a
 							>
-						</div>
+						</div> -->
 					</div>
 				</div>
 			</div>
@@ -170,7 +170,7 @@
 			</a>
 
 			<a
-				href="https://www.instagram.com/biiffbloom/"
+				href="https://www.instagram.com/biffbloom/"
 				type="button"
 				target="_blank"
 				class="text-surface rounded-full bg-transparent p-3 leading-normal font-medium uppercase transition duration-150 ease-in-out hover:bg-zinc-100 focus:ring-0 focus:outline-none dark:text-white"
