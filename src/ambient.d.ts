@@ -1,24 +1,32 @@
 export interface Film {
 	name: string;
-	image: string | null;
-	director: string;
-	origin?: string;
-	website: string | null;
-	description: string;
-	socials: {
-		facebook?: string | null;
-		x?: string | null;
-	};
+	city: string;
+	country: string;
+	day: string;
+	directors: string;
+	duration: string;
+	instagram: string;
+	project_website: string;
+	state: string;
+	synopsis: string;
+	trailer_url: string;
+	writers: string;
+	order: number;
+	genres: string;
+	judging_status: string;
+	project_type: string;
+	festival_year: string;
+	date: string;
+	image?: string;
 }
 
 export interface FilmBlock {
+	day: string;
+	type: string;
 	date: string;
 	title: string;
-	location: string;
-	locationWebsite: string;
-	startTime: string;
-	lightsOutTime: string | null;
-	films: Film[];
+	timeBlock: string;
+	order: number;
 }
 
 export interface TabItem {

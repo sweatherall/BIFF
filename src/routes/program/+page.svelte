@@ -14,8 +14,5 @@
 </script>
 
 <div class="mx-auto max-w-[1200px]">
-	<!-- <Tabs {items} /> -->
-	<h1 class="text-center text-5xl font-semibold tracking-tight text-pretty text-black md:text-7xl">
-		Coming soon
-	</h1>
+	<Tabs {items} />
 </div>

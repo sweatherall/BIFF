@@ -9,7 +9,7 @@
 					Mission
 				</h1>
 				<p class="mt-8 text-lg font-medium text-pretty text-slate-900 sm:text-xl/8">
-					In its fourth year, BIIFF’s #1 goal is to show local and regional films next to films from
+					In its fourth year, BIFF’s #1 goal is to show local and regional films next to films from
 					all over the world. Bloomington, Indiana is rich in film-making history and talent, we at
 					BIFF believe it is our job to showcase it.
 				</p>

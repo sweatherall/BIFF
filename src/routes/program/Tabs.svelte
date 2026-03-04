@@ -24,7 +24,7 @@
 
 {#each items as item}
 	{#if activeTabValue == item.value}
-		<div class="mx-auto px-10 py-10">
+		<div class="mx-auto px-10 py-5">
 			<svelte:component this={item.component} />
 		</div>
 	{/if}

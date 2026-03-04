@@ -1,0 +1,17 @@
+[
+  { "day": "Thursday", "type": "Students", "date": "2026-04-02T00:00:00.000Z", "title": "Block 1", "timeBlock": "5:15–6:15 PM", "order": 1 },
+  { "day": "Thursday", "type": "Students", "date": "2026-04-02T00:00:00.000Z", "title": "Interviews", "timeBlock": "6:15–6:30 PM", "order": 2 },
+  { "day": "Thursday", "type": "Students", "date": "2026-04-02T00:00:00.000Z", "title": "Block 2", "timeBlock": "6:30–7:30 PM", "order": 3 },
+
+  { "day": "Friday", "type": "Shorts", "date": "2026-04-03T00:00:00.000Z", "title": "Meet & Greet", "timeBlock": "5:00–6:15 PM", "order": 1 },
+  { "day": "Friday", "type": "Shorts", "date": "2026-04-03T00:00:00.000Z", "title": "Block 1", "timeBlock": "6:30–7:40 PM", "order": 2 },
+  { "day": "Friday", "type": "Shorts", "date": "2026-04-03T00:00:00.000Z", "title": "Interviews", "timeBlock": "7:40–8:10 PM", "order": 3 },
+  { "day": "Friday", "type": "Shorts", "date": "2026-04-03T00:00:00.000Z", "title": "Block 2", "timeBlock": "8:10–9:20 PM", "order": 4 },
+  { "day": "Friday", "type": "Shorts", "date": "2026-04-03T00:00:00.000Z", "title": "Interviews", "timeBlock": "9:20–9:40 PM", "order": 5 },
+  { "day": "Friday", "type": "Shorts", "date": "2026-04-03T00:00:00.000Z", "title": "Awards", "timeBlock": "9:40–10:00 PM", "order": 6 },
+
+  { "day": "Saturday", "type": "", "date": "2026-04-04T00:00:00.000Z", "title": "Block 1", "timeBlock": "6:30–7:50 PM", "order": 1 },
+  { "day": "Saturday", "type": "", "date": "2026-04-04T00:00:00.000Z", "title": "Interviews", "timeBlock": "7:50–8:20 PM", "order": 2 },
+  { "day": "Saturday", "type": "", "date": "2026-04-04T00:00:00.000Z", "title": "Block 2", "timeBlock": "8:20–9:40 PM", "order": 3 },
+  { "day": "Saturday", "type": "", "date": "2026-04-04T00:00:00.000Z", "title": "Interviews", "timeBlock": "9:40–10:10 PM", "order": 4 }
+]
